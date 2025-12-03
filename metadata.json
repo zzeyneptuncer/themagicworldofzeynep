@@ -1,0 +1,7 @@
+{
+  "name": "Little Explorers: Animal Adventures",
+  "description": "An educational game package for children aged 5-6 featuring coloring, logic, story, and encryption mini-games with AI-generated feedback and rewards.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
